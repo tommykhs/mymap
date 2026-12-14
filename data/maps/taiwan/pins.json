@@ -1,856 +1,930 @@
 [
- {
-  "name": "台北車站（環島起終點 0K）",
-  "coords": [
-   25.0478,
-   121.517
-  ],
-  "place": {
-   "address": "環島1號線起點 · 多數人由此逆時針（西部南下）出發",
-   "icon": 1574,
-   "category": "Transport",
-   "color": "#263238",
-   "url": "https://www.google.com/maps/search/?api=1&query=25.0478,121.517"
+  {
+    "name": "松山車站（環島1號線 0K 起點）",
+    "coords": [
+      25.049476,
+      121.578294
+    ],
+    "place": {
+      "address": "台北市松山區 台鐵松山車站廣場 · 2016 年啟用的官方 0KM 地標 · 多數人由此逆時針（西部南下）出發",
+      "icon": 1574,
+      "category": "Transport",
+      "color": "#FF8C00",
+      "url": "https://www.google.com/maps/search/?api=1&query=25.049476,121.578294"
+    }
+  },
+  {
+    "name": "桃園國際機場 TPE",
+    "coords": [
+      25.07772,
+      121.23278
+    ],
+    "place": {
+      "address": "第一／第二航廈 · 環島起降點 · 距台1線約 10 km、距台北車站約 40 km · 單車可裝袋搭機捷往台北，或由此直接南下新竹",
+      "icon": 1504,
+      "category": "Transport",
+      "color": "#263238",
+      "url": "https://www.google.com/maps/search/?api=1&query=25.07772,121.23278"
+    }
+  },
+  {
+    "name": "富貴角燈塔（極北點）",
+    "coords": [
+      25.298,
+      121.537
+    ],
+    "place": {
+      "address": "新北石門 · 台灣本島最北 · 大環島北海岸段",
+      "icon": 1618,
+      "category": "NaturalScenery",
+      "color": "#0F9D58",
+      "url": "https://www.google.com/maps/search/?api=1&query=25.298,121.537"
+    }
+  },
+  {
+    "name": "三貂角燈塔（極東點）",
+    "coords": [
+      25.0077,
+      122.001
+    ],
+    "place": {
+      "address": "新北貢寮 · 台灣本島最東 · 台2線東北角",
+      "icon": 1618,
+      "category": "NaturalScenery",
+      "color": "#0F9D58",
+      "url": "https://www.google.com/maps/search/?api=1&query=25.0077,122.001"
+    }
+  },
+  {
+    "name": "鵝鑾鼻燈塔（極南點）",
+    "coords": [
+      21.9018,
+      120.8536
+    ],
+    "place": {
+      "address": "屏東恆春 · 台灣本島最南 · 只有大環島會繞到",
+      "icon": 1618,
+      "category": "NaturalScenery",
+      "color": "#0F9D58",
+      "url": "https://www.google.com/maps/search/?api=1&query=21.9018,120.8536"
+    }
+  },
+  {
+    "name": "國聖港燈塔（極西點）",
+    "coords": [
+      23.107,
+      120.04
+    ],
+    "place": {
+      "address": "台南七股 · 台灣本島最西 · 需由台17線岔出沙洲道路",
+      "icon": 1618,
+      "category": "NaturalScenery",
+      "color": "#0F9D58",
+      "url": "https://www.google.com/maps/search/?api=1&query=23.107,120.04"
+    }
+  },
+  {
+    "name": "壽卡鐵馬驛站",
+    "coords": [
+      22.2358,
+      120.793
+    ],
+    "place": {
+      "address": "屏東達仁交界 · 南迴公路最高點約 460 m · 環島必拍打卡點",
+      "icon": 1522,
+      "category": "Transport",
+      "color": "#263238",
+      "url": "https://www.google.com/maps/search/?api=1&query=22.2358,120.793"
+    }
+  },
+  {
+    "name": "武嶺",
+    "coords": [
+      24.1383,
+      121.2747
+    ],
+    "place": {
+      "address": "台14甲 · 3,275 m，台灣公路最高點 · 支線爬坡聖地",
+      "icon": 1634,
+      "category": "NaturalScenery",
+      "color": "#0F9D58",
+      "url": "https://www.google.com/maps/search/?api=1&query=24.1383,121.2747"
+    }
+  },
+  {
+    "name": "清水斷崖",
+    "coords": [
+      24.19,
+      121.66
+    ],
+    "place": {
+      "address": "蘇花公路台9 · 崖高 800 m 直落太平洋 · 環島最震撼路段",
+      "icon": 1535,
+      "category": "NaturalScenery",
+      "color": "#0F9D58",
+      "url": "https://www.google.com/maps/search/?api=1&query=24.19,121.66"
+    }
+  },
+  {
+    "name": "太魯閣牌樓",
+    "coords": [
+      24.158,
+      121.622
+    ],
+    "place": {
+      "address": "花蓮秀林 · 太魯閣峽谷支線入口（台8）",
+      "icon": 1535,
+      "category": "BuildingCulture",
+      "color": "#2979FF",
+      "url": "https://www.google.com/maps/search/?api=1&query=24.158,121.622"
+    }
+  },
+  {
+    "name": "北回歸線標誌公園",
+    "coords": [
+      23.4518,
+      120.4178
+    ],
+    "place": {
+      "address": "嘉義水上 · 台1線旁 · 北緯23.5度，過了就是熱帶",
+      "icon": 1608,
+      "category": "BuildingCulture",
+      "color": "#2979FF",
+      "url": "https://www.google.com/maps/search/?api=1&query=23.459,120.403"
+    }
+  },
+  {
+    "name": "伯朗大道",
+    "coords": [
+      23.113,
+      121.218
+    ],
+    "place": {
+      "address": "台東池上 · 花東縱谷稻田筆直農路 · 台9線旁岔出",
+      "icon": 1535,
+      "category": "NaturalScenery",
+      "color": "#0F9D58",
+      "url": "https://www.google.com/maps/search/?api=1&query=23.113,121.218"
+    }
+  },
+  {
+    "name": "多良車站",
+    "coords": [
+      22.448,
+      120.948
+    ],
+    "place": {
+      "address": "台東太麻里 · 南迴線「最美車站」· 台9線上方觀景台",
+      "icon": 1716,
+      "category": "Transport",
+      "color": "#263238",
+      "url": "https://www.google.com/maps/search/?api=1&query=22.448,120.948"
+    }
+  },
+  {
+    "name": "日月潭 水社碼頭",
+    "coords": [
+      23.866,
+      120.91
+    ],
+    "place": {
+      "address": "南投魚池 · 環湖自行車道起點 · CNN 全球十大最美自行車道",
+      "icon": 1535,
+      "category": "NaturalScenery",
+      "color": "#0F9D58",
+      "url": "https://www.google.com/maps/search/?api=1&query=23.866,120.91"
+    }
+  },
+  {
+    "name": "七星潭",
+    "coords": [
+      24.028,
+      121.628
+    ],
+    "place": {
+      "address": "花蓮新城 · 月牙形礫石灣 · 蘇花段前最後補給",
+      "icon": 1535,
+      "category": "NaturalScenery",
+      "color": "#0F9D58",
+      "url": "https://www.google.com/maps/search/?api=1&query=24.028,121.628"
+    }
+  },
+  {
+    "name": "關山環鎮自行車道",
+    "coords": [
+      23.044,
+      121.162
+    ],
+    "place": {
+      "address": "台東關山 · 全台第一條環鎮自行車道 12 km",
+      "icon": 1522,
+      "category": "Transport",
+      "color": "#263238",
+      "url": "https://www.google.com/maps/search/?api=1&query=23.044,121.162"
+    }
+  },
+  {
+    "name": "新竹（Day 1）",
+    "coords": [
+      24.8015,
+      120.9715
+    ],
+    "place": {
+      "address": "台北→新竹 約 95 km · 台1線，全程平路",
+      "icon": 1602,
+      "category": "Accommodation",
+      "color": "#757575",
+      "url": "https://www.google.com/maps/search/?api=1&query=24.8015,120.9715"
+    }
+  },
+  {
+    "name": "台中（Day 2）",
+    "coords": [
+      24.1377,
+      120.6869
+    ],
+    "place": {
+      "address": "新竹→台中 約 110 km · 注意：台1線由清水、沙鹿西側繞過，入台中市區要東折約 12 km；想省距離可宿沙鹿或清水",
+      "icon": 1602,
+      "category": "Accommodation",
+      "color": "#757575",
+      "url": "https://www.google.com/maps/search/?api=1&query=24.1377,120.6869"
+    }
+  },
+  {
+    "name": "斗南 / 西螺（Day 3）",
+    "coords": [
+      23.6786,
+      120.48
+    ],
+    "place": {
+      "address": "台中→斗南 約 90 km · 過西螺大橋",
+      "icon": 1602,
+      "category": "Accommodation",
+      "color": "#757575",
+      "url": "https://www.google.com/maps/search/?api=1&query=23.6786,120.48"
+    }
+  },
+  {
+    "name": "台南（Day 4）",
+    "coords": [
+      22.9908,
+      120.2133
+    ],
+    "place": {
+      "address": "斗南→台南 約 105 km · 經嘉義、北回歸線",
+      "icon": 1602,
+      "category": "Accommodation",
+      "color": "#757575",
+      "url": "https://www.google.com/maps/search/?api=1&query=22.9908,120.2133"
+    }
+  },
+  {
+    "name": "高雄（Day 5）",
+    "coords": [
+      22.6273,
+      120.3014
+    ],
+    "place": {
+      "address": "台南→高雄 約 55 km · 體力好可直接推到枋寮",
+      "icon": 1602,
+      "category": "Accommodation",
+      "color": "#757575",
+      "url": "https://www.google.com/maps/search/?api=1&query=22.6273,120.3014"
+    }
+  },
+  {
+    "name": "枋寮（Day 5–6）",
+    "coords": [
+      22.366,
+      120.593
+    ],
+    "place": {
+      "address": "高雄→枋寮 約 70 km · 南迴前最後大補給",
+      "icon": 1602,
+      "category": "Accommodation",
+      "color": "#757575",
+      "url": "https://www.google.com/maps/search/?api=1&query=22.366,120.593"
+    }
+  },
+  {
+    "name": "台東（Day 6）",
+    "coords": [
+      22.7583,
+      121.1444
+    ],
+    "place": {
+      "address": "枋寮→台東 約 125 km · 翻壽卡，環島最硬一天",
+      "icon": 1602,
+      "category": "Accommodation",
+      "color": "#757575",
+      "url": "https://www.google.com/maps/search/?api=1&query=22.7583,121.1444"
+    }
+  },
+  {
+    "name": "玉里（Day 7）",
+    "coords": [
+      23.334,
+      121.316
+    ],
+    "place": {
+      "address": "台東→玉里 約 95 km · 花東縱谷台9線",
+      "icon": 1602,
+      "category": "Accommodation",
+      "color": "#757575",
+      "url": "https://www.google.com/maps/search/?api=1&query=23.334,121.316"
+    }
+  },
+  {
+    "name": "花蓮（Day 8）",
+    "coords": [
+      23.993,
+      121.601
+    ],
+    "place": {
+      "address": "玉里→花蓮 約 90 km · 太魯閣支線由此出發",
+      "icon": 1602,
+      "category": "Accommodation",
+      "color": "#757575",
+      "url": "https://www.google.com/maps/search/?api=1&query=23.993,121.601"
+    }
+  },
+  {
+    "name": "蘇澳（Day 9）",
+    "coords": [
+      24.594,
+      121.842
+    ],
+    "place": {
+      "address": "花蓮→蘇澳 約 85 km · 蘇花公路，須避開砂石車時段",
+      "icon": 1602,
+      "category": "Accommodation",
+      "color": "#757575",
+      "url": "https://www.google.com/maps/search/?api=1&query=24.594,121.842"
+    }
+  },
+  {
+    "name": "宜蘭",
+    "coords": [
+      24.757,
+      121.753
+    ],
+    "place": {
+      "address": "小環島由此走北宜公路（台9）翻回台北，約 60 km",
+      "icon": 1602,
+      "category": "Accommodation",
+      "color": "#757575",
+      "url": "https://www.google.com/maps/search/?api=1&query=24.757,121.753"
+    }
+  },
+  {
+    "name": "福隆",
+    "coords": [
+      25.015,
+      121.944
+    ],
+    "place": {
+      "address": "環島1號線走台2線東北角 · 便當與舊草嶺隧道自行車道",
+      "icon": 1602,
+      "category": "Accommodation",
+      "color": "#757575",
+      "url": "https://www.google.com/maps/search/?api=1&query=25.015,121.944"
+    }
+  },
+  {
+    "name": "野柳地質公園",
+    "coords": [
+      25.21135,
+      121.69638
+    ],
+    "place": {
+      "address": "新北萬里 · 北海岸台2線 · 女王頭",
+      "icon": 1535,
+      "category": "NaturalScenery",
+      "color": "#0F9D58",
+      "url": "https://www.google.com/maps/search/?api=1&query=25.21135,121.69638"
+    }
+  },
+  {
+    "name": "基隆廟口夜市",
+    "coords": [
+      25.12855,
+      121.74285
+    ],
+    "place": {
+      "address": "基隆仁愛區 · 台2線起點旁",
+      "icon": 1577,
+      "category": "FoodBeverage",
+      "color": "#F4B400",
+      "url": "https://www.google.com/maps/search/?api=1&query=25.12855,121.74285"
+    }
+  },
+  {
+    "name": "九份老街",
+    "coords": [
+      25.10862,
+      121.84443
+    ],
+    "place": {
+      "address": "新北瑞芳 · 台2丁岔上山，陡",
+      "icon": 1535,
+      "category": "BuildingCulture",
+      "color": "#2979FF",
+      "url": "https://www.google.com/maps/search/?api=1&query=25.10862,121.84443"
+    }
+  },
+  {
+    "name": "舊草嶺隧道",
+    "coords": [
+      25.00432,
+      121.95847
+    ],
+    "place": {
+      "address": "新北貢寮 · 2.1 km 鐵道改建單車隧道 · 環島1號線上",
+      "icon": 1522,
+      "category": "Transport",
+      "color": "#263238",
+      "url": "https://www.google.com/maps/search/?api=1&query=25.00432,121.95847"
+    }
+  },
+  {
+    "name": "福隆海水浴場",
+    "coords": [
+      25.02225,
+      121.94275
+    ],
+    "place": {
+      "address": "新北貢寮 · 福隆便當",
+      "icon": 1535,
+      "category": "NaturalScenery",
+      "color": "#0F9D58",
+      "url": "https://www.google.com/maps/search/?api=1&query=25.02225,121.94275"
+    }
+  },
+  {
+    "name": "淡水老街",
+    "coords": [
+      25.17184,
+      121.4378
+    ],
+    "place": {
+      "address": "新北淡水 · 大環島北海岸段終點",
+      "icon": 1577,
+      "category": "FoodBeverage",
+      "color": "#F4B400",
+      "url": "https://www.google.com/maps/search/?api=1&query=25.17184,121.4378"
+    }
+  },
+  {
+    "name": "烏石港",
+    "coords": [
+      24.87066,
+      121.83588
+    ],
+    "place": {
+      "address": "宜蘭頭城 · 龜山島展望",
+      "icon": 1535,
+      "category": "NaturalScenery",
+      "color": "#0F9D58",
+      "url": "https://www.google.com/maps/search/?api=1&query=24.87066,121.83588"
+    }
+  },
+  {
+    "name": "羅東夜市",
+    "coords": [
+      24.67661,
+      121.76962
+    ],
+    "place": {
+      "address": "宜蘭羅東 · 蘇花之後第一個大補給",
+      "icon": 1577,
+      "category": "FoodBeverage",
+      "color": "#F4B400",
+      "url": "https://www.google.com/maps/search/?api=1&query=24.67661,121.76962"
+    }
+  },
+  {
+    "name": "冬山河親水公園",
+    "coords": [
+      24.67358,
+      121.81529
+    ],
+    "place": {
+      "address": "宜蘭五結 · 環島2號線鐵路接駁點之一",
+      "icon": 1535,
+      "category": "NaturalScenery",
+      "color": "#0F9D58",
+      "url": "https://www.google.com/maps/search/?api=1&query=24.67358,121.81529"
+    }
+  },
+  {
+    "name": "瑞穗牧場",
+    "coords": [
+      23.48067,
+      121.34579
+    ],
+    "place": {
+      "address": "花蓮瑞穗 · 花東縱谷台9線",
+      "icon": 1577,
+      "category": "FoodBeverage",
+      "color": "#F4B400",
+      "url": "https://www.google.com/maps/search/?api=1&query=23.48067,121.34579"
+    }
+  },
+  {
+    "name": "六十石山",
+    "coords": [
+      23.21911,
+      121.31757
+    ],
+    "place": {
+      "address": "花蓮富里 · 金針花海，8–9月",
+      "icon": 1634,
+      "category": "NaturalScenery",
+      "color": "#0F9D58",
+      "url": "https://www.google.com/maps/search/?api=1&query=23.21911,121.31757"
+    }
+  },
+  {
+    "name": "石梯坪",
+    "coords": [
+      23.48266,
+      121.50956
+    ],
+    "place": {
+      "address": "花蓮豐濱 · 台11海岸線（大環島）",
+      "icon": 1535,
+      "category": "NaturalScenery",
+      "color": "#0F9D58",
+      "url": "https://www.google.com/maps/search/?api=1&query=23.48266,121.50956"
+    }
+  },
+  {
+    "name": "三仙台",
+    "coords": [
+      23.12528,
+      121.41776
+    ],
+    "place": {
+      "address": "台東成功 · 八拱跨海步橋 · 台11線",
+      "icon": 1535,
+      "category": "NaturalScenery",
+      "color": "#0F9D58",
+      "url": "https://www.google.com/maps/search/?api=1&query=23.12528,121.41776"
+    }
+  },
+  {
+    "name": "鹿野高台",
+    "coords": [
+      22.91286,
+      121.11945
+    ],
+    "place": {
+      "address": "台東鹿野 · 熱氣球嘉年華",
+      "icon": 1634,
+      "category": "NaturalScenery",
+      "color": "#0F9D58",
+      "url": "https://www.google.com/maps/search/?api=1&query=22.91286,121.11945"
+    }
+  },
+  {
+    "name": "台東鐵花村",
+    "coords": [
+      22.7554,
+      121.1468
+    ],
+    "place": {
+      "address": "台東市 · 舊鐵道倉庫改建",
+      "icon": 1535,
+      "category": "ShoppingEntertainment",
+      "color": "#DB4437",
+      "url": "https://www.google.com/maps/search/?api=1&query=23.1252,121.21849"
+    }
+  },
+  {
+    "name": "金崙溫泉",
+    "coords": [
+      22.5585,
+      120.9668
+    ],
+    "place": {
+      "address": "台東太麻里 · 南迴線上泡湯點",
+      "icon": 1602,
+      "category": "Accommodation",
+      "color": "#757575",
+      "url": "https://www.google.com/maps/search/?api=1&query=22.53031,120.94017"
+    }
+  },
+  {
+    "name": "墾丁大街",
+    "coords": [
+      21.94509,
+      120.79897
+    ],
+    "place": {
+      "address": "屏東恆春 · 大環島才會經過",
+      "icon": 1535,
+      "category": "ShoppingEntertainment",
+      "color": "#DB4437",
+      "url": "https://www.google.com/maps/search/?api=1&query=21.94509,120.79897"
+    }
+  },
+  {
+    "name": "龍磐公園",
+    "coords": [
+      21.9278,
+      120.84697
+    ],
+    "place": {
+      "address": "屏東恆春 · 台26線草原崖景",
+      "icon": 1535,
+      "category": "NaturalScenery",
+      "color": "#0F9D58",
+      "url": "https://www.google.com/maps/search/?api=1&query=21.9278,120.84697"
+    }
+  },
+  {
+    "name": "旗津",
+    "coords": [
+      22.59057,
+      120.28443
+    ],
+    "place": {
+      "address": "高雄旗津 · 渡輪可載單車",
+      "icon": 1535,
+      "category": "NaturalScenery",
+      "color": "#0F9D58",
+      "url": "https://www.google.com/maps/search/?api=1&query=22.59057,120.28443"
+    }
+  },
+  {
+    "name": "駁二藝術特區",
+    "coords": [
+      22.61953,
+      120.28162
+    ],
+    "place": {
+      "address": "高雄鹽埕 · 舊港區倉庫群",
+      "icon": 1535,
+      "category": "BuildingCulture",
+      "color": "#2979FF",
+      "url": "https://www.google.com/maps/search/?api=1&query=22.61953,120.28162"
+    }
+  },
+  {
+    "name": "西子灣",
+    "coords": [
+      22.62137,
+      120.2748
+    ],
+    "place": {
+      "address": "高雄鼓山 · 看夕陽",
+      "icon": 1535,
+      "category": "NaturalScenery",
+      "color": "#0F9D58",
+      "url": "https://www.google.com/maps/search/?api=1&query=22.62137,120.2748"
+    }
+  },
+  {
+    "name": "佛光山",
+    "coords": [
+      22.75056,
+      120.44528
+    ],
+    "place": {
+      "address": "高雄大樹 · 台1線旁",
+      "icon": 1535,
+      "category": "BuildingCulture",
+      "color": "#2979FF",
+      "url": "https://www.google.com/maps/search/?api=1&query=22.75056,120.44528"
+    }
+  },
+  {
+    "name": "安平古堡",
+    "coords": [
+      23.00161,
+      120.16057
+    ],
+    "place": {
+      "address": "台南安平 · 台17線旁",
+      "icon": 1535,
+      "category": "BuildingCulture",
+      "color": "#2979FF",
+      "url": "https://www.google.com/maps/search/?api=1&query=23.00161,120.16057"
+    }
+  },
+  {
+    "name": "赤崁樓",
+    "coords": [
+      22.99727,
+      120.2027
+    ],
+    "place": {
+      "address": "台南中西區 · 台1線市區",
+      "icon": 1535,
+      "category": "BuildingCulture",
+      "color": "#2979FF",
+      "url": "https://www.google.com/maps/search/?api=1&query=22.99727,120.2027"
+    }
+  },
+  {
+    "name": "奇美博物館",
+    "coords": [
+      22.93446,
+      120.22646
+    ],
+    "place": {
+      "address": "台南仁德 · 官方環島支線串連景點",
+      "icon": 1535,
+      "category": "BuildingCulture",
+      "color": "#2979FF",
+      "url": "https://www.google.com/maps/search/?api=1&query=22.93446,120.22646"
+    }
+  },
+  {
+    "name": "故宮南院",
+    "coords": [
+      23.47588,
+      120.29403
+    ],
+    "place": {
+      "address": "嘉義太保 · 官方環島支線串連景點",
+      "icon": 1535,
+      "category": "BuildingCulture",
+      "color": "#2979FF",
+      "url": "https://www.google.com/maps/search/?api=1&query=23.47588,120.29403"
+    }
+  },
+  {
+    "name": "高美濕地",
+    "coords": [
+      24.31034,
+      120.55019
+    ],
+    "place": {
+      "address": "台中清水 · 台17／西濱旁木棧道夕陽",
+      "icon": 1535,
+      "category": "NaturalScenery",
+      "color": "#0F9D58",
+      "url": "https://www.google.com/maps/search/?api=1&query=24.31034,120.55019"
+    }
+  },
+  {
+    "name": "彰化扇形車庫",
+    "coords": [
+      24.08585,
+      120.54012
+    ],
+    "place": {
+      "address": "彰化市 · 台1線旁，火車頭轉盤",
+      "icon": 1716,
+      "category": "Transport",
+      "color": "#263238",
+      "url": "https://www.google.com/maps/search/?api=1&query=24.08585,120.54012"
+    }
+  },
+  {
+    "name": "鹿港老街",
+    "coords": [
+      24.05634,
+      120.43261
+    ],
+    "place": {
+      "address": "彰化鹿港 · 大環島西濱岔入",
+      "icon": 1535,
+      "category": "BuildingCulture",
+      "color": "#2979FF",
+      "url": "https://www.google.com/maps/search/?api=1&query=24.05634,120.43261"
+    }
+  },
+  {
+    "name": "西螺大橋",
+    "coords": [
+      23.81243,
+      120.46087
+    ],
+    "place": {
+      "address": "雲林西螺 · 台1線跨濁水溪地標",
+      "icon": 1535,
+      "category": "Transport",
+      "color": "#263238",
+      "url": "https://www.google.com/maps/search/?api=1&query=23.81243,120.46087"
+    }
+  },
+  {
+    "name": "新竹都城隍廟",
+    "coords": [
+      24.80436,
+      120.96607
+    ],
+    "place": {
+      "address": "新竹市 · 台1線市區小吃",
+      "icon": 1577,
+      "category": "FoodBeverage",
+      "color": "#F4B400",
+      "url": "https://www.google.com/maps/search/?api=1&query=24.80436,120.96607"
+    }
+  },
+  {
+    "name": "花蓮東大門夜市",
+    "coords": [
+      23.9767,
+      121.609
+    ],
+    "place": {
+      "address": "花蓮市 · 台9線旁",
+      "icon": 1577,
+      "category": "FoodBeverage",
+      "color": "#F4B400",
+      "url": "https://www.google.com/maps/search/?api=1&query=23.9767,121.609"
+    }
+  },
+  {
+    "name": "北回歸線標誌 靜浦",
+    "coords": [
+      23.4134,
+      121.5056
+    ],
+    "place": {
+      "address": "花蓮豐濱靜浦 · 台11線上的北回歸線（大環島）",
+      "icon": 1608,
+      "category": "BuildingCulture",
+      "color": "#2979FF",
+      "url": "https://www.google.com/maps/search/?api=1&query=23.4134,121.5056"
+    }
+  },
+  {
+    "name": "新竹南寮漁港",
+    "coords": [
+      24.8482,
+      120.928
+    ],
+    "place": {
+      "address": "新竹市 · 17公里海岸線自行車道起點",
+      "icon": 1522,
+      "category": "Transport",
+      "color": "#263238",
+      "url": "https://www.google.com/maps/search/?api=1&query=24.8482,120.928"
+    }
+  },
+  {
+    "name": "大稲埕碼頭",
+    "coords": [
+      25.0563948,
+      121.5076131
+    ],
+    "place": {
+      "address": "大稻埕碼頭, Datong District, Taipei City, 台湾 103",
+      "rating": 4.4,
+      "website": "",
+      "url": "https://maps.google.com/?cid=13521751508709828200&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=ja&gl=jp&source=apiv3",
+      "category": "Transport",
+      "color": "#263238"
+    }
+  },
+  {
+    "name": "大稲埕碼頭",
+    "coords": [
+      25.0566153,
+      121.5071455
+    ],
+    "place": {
+      "address": "103 台湾 台北市 大同区 大稲埕碼頭",
+      "rating": 4.5,
+      "website": "",
+      "url": "https://maps.google.com/?cid=15963819716266333160&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=ja&gl=jp&source=apiv3",
+      "category": "Transport",
+      "color": "#263238"
+    }
+  },
+  {
+    "name": "淡水漁人碼頭観景平台",
+    "coords": [
+      25.182054599999997,
+      121.41174029999998
+    ],
+    "place": {
+      "address": "No. 199號, Guanhai Rd, Shalun Village, Tamsui District, New Taipei City, 台湾 251",
+      "rating": 4.3,
+      "website": "",
+      "url": "https://maps.google.com/?cid=8868353387957997462&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=ja&gl=jp&source=apiv3",
+      "category": "Transport",
+      "color": "#263238"
+    }
+  },
+  {
+    "name": "新屋緑色走廊",
+    "coords": [
+      24.9694082,
+      121.0123765
+    ],
+    "place": {
+      "address": "Section 1, Guanhai Rd, Xinwu District, Taoyuan City, 台湾 327",
+      "rating": 4.3,
+      "website": "https://travel.tycg.gov.tw/zh-tw/Travel/Attraction/311",
+      "url": "https://maps.google.com/?cid=2704193083104481785&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgBIAA&hl=ja&gl=jp&source=apiv3",
+      "category": "Transport",
+      "color": "#263238"
+    }
   }
- },
- {
-  "name": "富貴角燈塔（極北點）",
-  "coords": [
-   25.298,
-   121.537
-  ],
-  "place": {
-   "address": "新北石門 · 台灣本島最北 · 大環島北海岸段",
-   "icon": 1618,
-   "category": "NaturalScenery",
-   "color": "#0F9D58",
-   "url": "https://www.google.com/maps/search/?api=1&query=25.298,121.537"
-  }
- },
- {
-  "name": "三貂角燈塔（極東點）",
-  "coords": [
-   25.0077,
-   122.001
-  ],
-  "place": {
-   "address": "新北貢寮 · 台灣本島最東 · 台2線東北角",
-   "icon": 1618,
-   "category": "NaturalScenery",
-   "color": "#0F9D58",
-   "url": "https://www.google.com/maps/search/?api=1&query=25.0077,122.001"
-  }
- },
- {
-  "name": "鵝鑾鼻燈塔（極南點）",
-  "coords": [
-   21.9018,
-   120.8536
-  ],
-  "place": {
-   "address": "屏東恆春 · 台灣本島最南 · 只有大環島會繞到",
-   "icon": 1618,
-   "category": "NaturalScenery",
-   "color": "#0F9D58",
-   "url": "https://www.google.com/maps/search/?api=1&query=21.9018,120.8536"
-  }
- },
- {
-  "name": "國聖港燈塔（極西點）",
-  "coords": [
-   23.107,
-   120.04
-  ],
-  "place": {
-   "address": "台南七股 · 台灣本島最西 · 需由台17線岔出沙洲道路",
-   "icon": 1618,
-   "category": "NaturalScenery",
-   "color": "#0F9D58",
-   "url": "https://www.google.com/maps/search/?api=1&query=23.107,120.04"
-  }
- },
- {
-  "name": "壽卡鐵馬驛站",
-  "coords": [
-   22.2358,
-   120.793
-  ],
-  "place": {
-   "address": "屏東達仁交界 · 南迴公路最高點約 460 m · 環島必拍打卡點",
-   "icon": 1522,
-   "category": "Transport",
-   "color": "#263238",
-   "url": "https://www.google.com/maps/search/?api=1&query=22.2358,120.793"
-  }
- },
- {
-  "name": "武嶺",
-  "coords": [
-   24.1383,
-   121.2747
-  ],
-  "place": {
-   "address": "台14甲 · 3,275 m，台灣公路最高點 · 支線爬坡聖地",
-   "icon": 1634,
-   "category": "NaturalScenery",
-   "color": "#0F9D58",
-   "url": "https://www.google.com/maps/search/?api=1&query=24.1383,121.2747"
-  }
- },
- {
-  "name": "清水斷崖",
-  "coords": [
-   24.19,
-   121.66
-  ],
-  "place": {
-   "address": "蘇花公路台9 · 崖高 800 m 直落太平洋 · 環島最震撼路段",
-   "icon": 1535,
-   "category": "NaturalScenery",
-   "color": "#0F9D58",
-   "url": "https://www.google.com/maps/search/?api=1&query=24.19,121.66"
-  }
- },
- {
-  "name": "太魯閣牌樓",
-  "coords": [
-   24.158,
-   121.622
-  ],
-  "place": {
-   "address": "花蓮秀林 · 太魯閣峽谷支線入口（台8）",
-   "icon": 1535,
-   "category": "BuildingCulture",
-   "color": "#2979FF",
-   "url": "https://www.google.com/maps/search/?api=1&query=24.158,121.622"
-  }
- },
- {
-  "name": "北回歸線標誌公園",
-  "coords": [
-   23.4518,
-   120.4178
-  ],
-  "place": {
-   "address": "嘉義水上 · 台1線旁 · 北緯23.5度，過了就是熱帶",
-   "icon": 1608,
-   "category": "BuildingCulture",
-   "color": "#2979FF",
-   "url": "https://www.google.com/maps/search/?api=1&query=23.459,120.403"
-  }
- },
- {
-  "name": "伯朗大道",
-  "coords": [
-   23.113,
-   121.218
-  ],
-  "place": {
-   "address": "台東池上 · 花東縱谷稻田筆直農路 · 台9線旁岔出",
-   "icon": 1535,
-   "category": "NaturalScenery",
-   "color": "#0F9D58",
-   "url": "https://www.google.com/maps/search/?api=1&query=23.113,121.218"
-  }
- },
- {
-  "name": "多良車站",
-  "coords": [
-   22.448,
-   120.948
-  ],
-  "place": {
-   "address": "台東太麻里 · 南迴線「最美車站」· 台9線上方觀景台",
-   "icon": 1716,
-   "category": "Transport",
-   "color": "#263238",
-   "url": "https://www.google.com/maps/search/?api=1&query=22.448,120.948"
-  }
- },
- {
-  "name": "日月潭 水社碼頭",
-  "coords": [
-   23.866,
-   120.91
-  ],
-  "place": {
-   "address": "南投魚池 · 環湖自行車道起點 · CNN 全球十大最美自行車道",
-   "icon": 1535,
-   "category": "NaturalScenery",
-   "color": "#0F9D58",
-   "url": "https://www.google.com/maps/search/?api=1&query=23.866,120.91"
-  }
- },
- {
-  "name": "七星潭",
-  "coords": [
-   24.028,
-   121.628
-  ],
-  "place": {
-   "address": "花蓮新城 · 月牙形礫石灣 · 蘇花段前最後補給",
-   "icon": 1535,
-   "category": "NaturalScenery",
-   "color": "#0F9D58",
-   "url": "https://www.google.com/maps/search/?api=1&query=24.028,121.628"
-  }
- },
- {
-  "name": "關山環鎮自行車道",
-  "coords": [
-   23.044,
-   121.162
-  ],
-  "place": {
-   "address": "台東關山 · 全台第一條環鎮自行車道 12 km",
-   "icon": 1522,
-   "category": "Transport",
-   "color": "#263238",
-   "url": "https://www.google.com/maps/search/?api=1&query=23.044,121.162"
-  }
- },
- {
-  "name": "新竹（Day 1）",
-  "coords": [
-   24.8015,
-   120.9715
-  ],
-  "place": {
-   "address": "台北→新竹 約 95 km · 台1線，全程平路",
-   "icon": 1602,
-   "category": "Accommodation",
-   "color": "#757575",
-   "url": "https://www.google.com/maps/search/?api=1&query=24.8015,120.9715"
-  }
- },
- {
-  "name": "台中（Day 2）",
-  "coords": [
-   24.1377,
-   120.6869
-  ],
-  "place": {
-   "address": "新竹→台中 約 110 km · 注意：台1線由清水、沙鹿西側繞過，入台中市區要東折約 12 km；想省距離可宿沙鹿或清水",
-   "icon": 1602,
-   "category": "Accommodation",
-   "color": "#757575",
-   "url": "https://www.google.com/maps/search/?api=1&query=24.1377,120.6869"
-  }
- },
- {
-  "name": "斗南 / 西螺（Day 3）",
-  "coords": [
-   23.6786,
-   120.48
-  ],
-  "place": {
-   "address": "台中→斗南 約 90 km · 過西螺大橋",
-   "icon": 1602,
-   "category": "Accommodation",
-   "color": "#757575",
-   "url": "https://www.google.com/maps/search/?api=1&query=23.6786,120.48"
-  }
- },
- {
-  "name": "台南（Day 4）",
-  "coords": [
-   22.9908,
-   120.2133
-  ],
-  "place": {
-   "address": "斗南→台南 約 105 km · 經嘉義、北回歸線",
-   "icon": 1602,
-   "category": "Accommodation",
-   "color": "#757575",
-   "url": "https://www.google.com/maps/search/?api=1&query=22.9908,120.2133"
-  }
- },
- {
-  "name": "高雄（Day 5）",
-  "coords": [
-   22.6273,
-   120.3014
-  ],
-  "place": {
-   "address": "台南→高雄 約 55 km · 體力好可直接推到枋寮",
-   "icon": 1602,
-   "category": "Accommodation",
-   "color": "#757575",
-   "url": "https://www.google.com/maps/search/?api=1&query=22.6273,120.3014"
-  }
- },
- {
-  "name": "枋寮（Day 5–6）",
-  "coords": [
-   22.366,
-   120.593
-  ],
-  "place": {
-   "address": "高雄→枋寮 約 70 km · 南迴前最後大補給",
-   "icon": 1602,
-   "category": "Accommodation",
-   "color": "#757575",
-   "url": "https://www.google.com/maps/search/?api=1&query=22.366,120.593"
-  }
- },
- {
-  "name": "台東（Day 6）",
-  "coords": [
-   22.7583,
-   121.1444
-  ],
-  "place": {
-   "address": "枋寮→台東 約 125 km · 翻壽卡，環島最硬一天",
-   "icon": 1602,
-   "category": "Accommodation",
-   "color": "#757575",
-   "url": "https://www.google.com/maps/search/?api=1&query=22.7583,121.1444"
-  }
- },
- {
-  "name": "玉里（Day 7）",
-  "coords": [
-   23.334,
-   121.316
-  ],
-  "place": {
-   "address": "台東→玉里 約 95 km · 花東縱谷台9線",
-   "icon": 1602,
-   "category": "Accommodation",
-   "color": "#757575",
-   "url": "https://www.google.com/maps/search/?api=1&query=23.334,121.316"
-  }
- },
- {
-  "name": "花蓮（Day 8）",
-  "coords": [
-   23.993,
-   121.601
-  ],
-  "place": {
-   "address": "玉里→花蓮 約 90 km · 太魯閣支線由此出發",
-   "icon": 1602,
-   "category": "Accommodation",
-   "color": "#757575",
-   "url": "https://www.google.com/maps/search/?api=1&query=23.993,121.601"
-  }
- },
- {
-  "name": "蘇澳（Day 9）",
-  "coords": [
-   24.594,
-   121.842
-  ],
-  "place": {
-   "address": "花蓮→蘇澳 約 85 km · 蘇花公路，須避開砂石車時段",
-   "icon": 1602,
-   "category": "Accommodation",
-   "color": "#757575",
-   "url": "https://www.google.com/maps/search/?api=1&query=24.594,121.842"
-  }
- },
- {
-  "name": "宜蘭",
-  "coords": [
-   24.757,
-   121.753
-  ],
-  "place": {
-   "address": "小環島由此走北宜公路（台9）翻回台北，約 60 km",
-   "icon": 1602,
-   "category": "Accommodation",
-   "color": "#757575",
-   "url": "https://www.google.com/maps/search/?api=1&query=24.757,121.753"
-  }
- },
- {
-  "name": "福隆",
-  "coords": [
-   25.015,
-   121.944
-  ],
-  "place": {
-   "address": "環島1號線走台2線東北角 · 便當與舊草嶺隧道自行車道",
-   "icon": 1602,
-   "category": "Accommodation",
-   "color": "#757575",
-   "url": "https://www.google.com/maps/search/?api=1&query=25.015,121.944"
-  }
- },
- {
-  "name": "野柳地質公園",
-  "coords": [
-   25.21135,
-   121.69638
-  ],
-  "place": {
-   "address": "新北萬里 · 北海岸台2線 · 女王頭",
-   "icon": 1535,
-   "category": "NaturalScenery",
-   "color": "#0F9D58",
-   "url": "https://www.google.com/maps/search/?api=1&query=25.21135,121.69638"
-  }
- },
- {
-  "name": "基隆廟口夜市",
-  "coords": [
-   25.12855,
-   121.74285
-  ],
-  "place": {
-   "address": "基隆仁愛區 · 台2線起點旁",
-   "icon": 1577,
-   "category": "FoodBeverage",
-   "color": "#F4B400",
-   "url": "https://www.google.com/maps/search/?api=1&query=25.12855,121.74285"
-  }
- },
- {
-  "name": "九份老街",
-  "coords": [
-   25.10862,
-   121.84443
-  ],
-  "place": {
-   "address": "新北瑞芳 · 台2丁岔上山，陡",
-   "icon": 1535,
-   "category": "BuildingCulture",
-   "color": "#2979FF",
-   "url": "https://www.google.com/maps/search/?api=1&query=25.10862,121.84443"
-  }
- },
- {
-  "name": "舊草嶺隧道",
-  "coords": [
-   25.00432,
-   121.95847
-  ],
-  "place": {
-   "address": "新北貢寮 · 2.1 km 鐵道改建單車隧道 · 環島1號線上",
-   "icon": 1522,
-   "category": "Transport",
-   "color": "#263238",
-   "url": "https://www.google.com/maps/search/?api=1&query=25.00432,121.95847"
-  }
- },
- {
-  "name": "福隆海水浴場",
-  "coords": [
-   25.02225,
-   121.94275
-  ],
-  "place": {
-   "address": "新北貢寮 · 福隆便當",
-   "icon": 1535,
-   "category": "NaturalScenery",
-   "color": "#0F9D58",
-   "url": "https://www.google.com/maps/search/?api=1&query=25.02225,121.94275"
-  }
- },
- {
-  "name": "淡水老街",
-  "coords": [
-   25.17184,
-   121.4378
-  ],
-  "place": {
-   "address": "新北淡水 · 大環島北海岸段終點",
-   "icon": 1577,
-   "category": "FoodBeverage",
-   "color": "#F4B400",
-   "url": "https://www.google.com/maps/search/?api=1&query=25.17184,121.4378"
-  }
- },
- {
-  "name": "烏石港",
-  "coords": [
-   24.87066,
-   121.83588
-  ],
-  "place": {
-   "address": "宜蘭頭城 · 龜山島展望",
-   "icon": 1535,
-   "category": "NaturalScenery",
-   "color": "#0F9D58",
-   "url": "https://www.google.com/maps/search/?api=1&query=24.87066,121.83588"
-  }
- },
- {
-  "name": "羅東夜市",
-  "coords": [
-   24.67661,
-   121.76962
-  ],
-  "place": {
-   "address": "宜蘭羅東 · 蘇花之後第一個大補給",
-   "icon": 1577,
-   "category": "FoodBeverage",
-   "color": "#F4B400",
-   "url": "https://www.google.com/maps/search/?api=1&query=24.67661,121.76962"
-  }
- },
- {
-  "name": "冬山河親水公園",
-  "coords": [
-   24.67358,
-   121.81529
-  ],
-  "place": {
-   "address": "宜蘭五結 · 環島2號線鐵路接駁點之一",
-   "icon": 1535,
-   "category": "NaturalScenery",
-   "color": "#0F9D58",
-   "url": "https://www.google.com/maps/search/?api=1&query=24.67358,121.81529"
-  }
- },
- {
-  "name": "瑞穗牧場",
-  "coords": [
-   23.48067,
-   121.34579
-  ],
-  "place": {
-   "address": "花蓮瑞穗 · 花東縱谷台9線",
-   "icon": 1577,
-   "category": "FoodBeverage",
-   "color": "#F4B400",
-   "url": "https://www.google.com/maps/search/?api=1&query=23.48067,121.34579"
-  }
- },
- {
-  "name": "六十石山",
-  "coords": [
-   23.21911,
-   121.31757
-  ],
-  "place": {
-   "address": "花蓮富里 · 金針花海，8–9月",
-   "icon": 1634,
-   "category": "NaturalScenery",
-   "color": "#0F9D58",
-   "url": "https://www.google.com/maps/search/?api=1&query=23.21911,121.31757"
-  }
- },
- {
-  "name": "石梯坪",
-  "coords": [
-   23.48266,
-   121.50956
-  ],
-  "place": {
-   "address": "花蓮豐濱 · 台11海岸線（大環島）",
-   "icon": 1535,
-   "category": "NaturalScenery",
-   "color": "#0F9D58",
-   "url": "https://www.google.com/maps/search/?api=1&query=23.48266,121.50956"
-  }
- },
- {
-  "name": "三仙台",
-  "coords": [
-   23.12528,
-   121.41776
-  ],
-  "place": {
-   "address": "台東成功 · 八拱跨海步橋 · 台11線",
-   "icon": 1535,
-   "category": "NaturalScenery",
-   "color": "#0F9D58",
-   "url": "https://www.google.com/maps/search/?api=1&query=23.12528,121.41776"
-  }
- },
- {
-  "name": "鹿野高台",
-  "coords": [
-   22.91286,
-   121.11945
-  ],
-  "place": {
-   "address": "台東鹿野 · 熱氣球嘉年華",
-   "icon": 1634,
-   "category": "NaturalScenery",
-   "color": "#0F9D58",
-   "url": "https://www.google.com/maps/search/?api=1&query=22.91286,121.11945"
-  }
- },
- {
-  "name": "台東鐵花村",
-  "coords": [
-   22.7554,
-   121.1468
-  ],
-  "place": {
-   "address": "台東市 · 舊鐵道倉庫改建",
-   "icon": 1535,
-   "category": "ShoppingEntertainment",
-   "color": "#DB4437",
-   "url": "https://www.google.com/maps/search/?api=1&query=23.1252,121.21849"
-  }
- },
- {
-  "name": "金崙溫泉",
-  "coords": [
-   22.5585,
-   120.9668
-  ],
-  "place": {
-   "address": "台東太麻里 · 南迴線上泡湯點",
-   "icon": 1602,
-   "category": "Accommodation",
-   "color": "#757575",
-   "url": "https://www.google.com/maps/search/?api=1&query=22.53031,120.94017"
-  }
- },
- {
-  "name": "墾丁大街",
-  "coords": [
-   21.94509,
-   120.79897
-  ],
-  "place": {
-   "address": "屏東恆春 · 大環島才會經過",
-   "icon": 1535,
-   "category": "ShoppingEntertainment",
-   "color": "#DB4437",
-   "url": "https://www.google.com/maps/search/?api=1&query=21.94509,120.79897"
-  }
- },
- {
-  "name": "龍磐公園",
-  "coords": [
-   21.9278,
-   120.84697
-  ],
-  "place": {
-   "address": "屏東恆春 · 台26線草原崖景",
-   "icon": 1535,
-   "category": "NaturalScenery",
-   "color": "#0F9D58",
-   "url": "https://www.google.com/maps/search/?api=1&query=21.9278,120.84697"
-  }
- },
- {
-  "name": "旗津",
-  "coords": [
-   22.59057,
-   120.28443
-  ],
-  "place": {
-   "address": "高雄旗津 · 渡輪可載單車",
-   "icon": 1535,
-   "category": "NaturalScenery",
-   "color": "#0F9D58",
-   "url": "https://www.google.com/maps/search/?api=1&query=22.59057,120.28443"
-  }
- },
- {
-  "name": "駁二藝術特區",
-  "coords": [
-   22.61953,
-   120.28162
-  ],
-  "place": {
-   "address": "高雄鹽埕 · 舊港區倉庫群",
-   "icon": 1535,
-   "category": "BuildingCulture",
-   "color": "#2979FF",
-   "url": "https://www.google.com/maps/search/?api=1&query=22.61953,120.28162"
-  }
- },
- {
-  "name": "西子灣",
-  "coords": [
-   22.62137,
-   120.2748
-  ],
-  "place": {
-   "address": "高雄鼓山 · 看夕陽",
-   "icon": 1535,
-   "category": "NaturalScenery",
-   "color": "#0F9D58",
-   "url": "https://www.google.com/maps/search/?api=1&query=22.62137,120.2748"
-  }
- },
- {
-  "name": "佛光山",
-  "coords": [
-   22.75056,
-   120.44528
-  ],
-  "place": {
-   "address": "高雄大樹 · 台1線旁",
-   "icon": 1535,
-   "category": "BuildingCulture",
-   "color": "#2979FF",
-   "url": "https://www.google.com/maps/search/?api=1&query=22.75056,120.44528"
-  }
- },
- {
-  "name": "安平古堡",
-  "coords": [
-   23.00161,
-   120.16057
-  ],
-  "place": {
-   "address": "台南安平 · 台17線旁",
-   "icon": 1535,
-   "category": "BuildingCulture",
-   "color": "#2979FF",
-   "url": "https://www.google.com/maps/search/?api=1&query=23.00161,120.16057"
-  }
- },
- {
-  "name": "赤崁樓",
-  "coords": [
-   22.99727,
-   120.2027
-  ],
-  "place": {
-   "address": "台南中西區 · 台1線市區",
-   "icon": 1535,
-   "category": "BuildingCulture",
-   "color": "#2979FF",
-   "url": "https://www.google.com/maps/search/?api=1&query=22.99727,120.2027"
-  }
- },
- {
-  "name": "奇美博物館",
-  "coords": [
-   22.93446,
-   120.22646
-  ],
-  "place": {
-   "address": "台南仁德 · 官方環島支線串連景點",
-   "icon": 1535,
-   "category": "BuildingCulture",
-   "color": "#2979FF",
-   "url": "https://www.google.com/maps/search/?api=1&query=22.93446,120.22646"
-  }
- },
- {
-  "name": "故宮南院",
-  "coords": [
-   23.47588,
-   120.29403
-  ],
-  "place": {
-   "address": "嘉義太保 · 官方環島支線串連景點",
-   "icon": 1535,
-   "category": "BuildingCulture",
-   "color": "#2979FF",
-   "url": "https://www.google.com/maps/search/?api=1&query=23.47588,120.29403"
-  }
- },
- {
-  "name": "高美濕地",
-  "coords": [
-   24.31034,
-   120.55019
-  ],
-  "place": {
-   "address": "台中清水 · 台17／西濱旁木棧道夕陽",
-   "icon": 1535,
-   "category": "NaturalScenery",
-   "color": "#0F9D58",
-   "url": "https://www.google.com/maps/search/?api=1&query=24.31034,120.55019"
-  }
- },
- {
-  "name": "彰化扇形車庫",
-  "coords": [
-   24.08585,
-   120.54012
-  ],
-  "place": {
-   "address": "彰化市 · 台1線旁，火車頭轉盤",
-   "icon": 1716,
-   "category": "Transport",
-   "color": "#263238",
-   "url": "https://www.google.com/maps/search/?api=1&query=24.08585,120.54012"
-  }
- },
- {
-  "name": "鹿港老街",
-  "coords": [
-   24.05634,
-   120.43261
-  ],
-  "place": {
-   "address": "彰化鹿港 · 大環島西濱岔入",
-   "icon": 1535,
-   "category": "BuildingCulture",
-   "color": "#2979FF",
-   "url": "https://www.google.com/maps/search/?api=1&query=24.05634,120.43261"
-  }
- },
- {
-  "name": "西螺大橋",
-  "coords": [
-   23.81243,
-   120.46087
-  ],
-  "place": {
-   "address": "雲林西螺 · 台1線跨濁水溪地標",
-   "icon": 1535,
-   "category": "Transport",
-   "color": "#263238",
-   "url": "https://www.google.com/maps/search/?api=1&query=23.81243,120.46087"
-  }
- },
- {
-  "name": "新竹都城隍廟",
-  "coords": [
-   24.80436,
-   120.96607
-  ],
-  "place": {
-   "address": "新竹市 · 台1線市區小吃",
-   "icon": 1577,
-   "category": "FoodBeverage",
-   "color": "#F4B400",
-   "url": "https://www.google.com/maps/search/?api=1&query=24.80436,120.96607"
-  }
- },
- {
-  "name": "花蓮東大門夜市",
-  "coords": [
-   23.9767,
-   121.609
-  ],
-  "place": {
-   "address": "花蓮市 · 台9線旁",
-   "icon": 1577,
-   "category": "FoodBeverage",
-   "color": "#F4B400",
-   "url": "https://www.google.com/maps/search/?api=1&query=23.9767,121.609"
-  }
- },
- {
-  "name": "北回歸線標誌 靜浦",
-  "coords": [
-   23.4134,
-   121.5056
-  ],
-  "place": {
-   "address": "花蓮豐濱靜浦 · 台11線上的北回歸線（大環島）",
-   "icon": 1608,
-   "category": "BuildingCulture",
-   "color": "#2979FF",
-   "url": "https://www.google.com/maps/search/?api=1&query=23.4134,121.5056"
-  }
- },
- {
-  "name": "新竹南寮漁港",
-  "coords": [
-   24.8482,
-   120.928
-  ],
-  "place": {
-   "address": "新竹市 · 17公里海岸線自行車道起點",
-   "icon": 1522,
-   "category": "Transport",
-   "color": "#263238",
-   "url": "https://www.google.com/maps/search/?api=1&query=24.8482,120.928"
-  }
- }
 ]
