@@ -1148,9 +1148,9 @@ map.on('popupopen', (e)=>{
  window._suppressNextPopupDeselect = true;
  if(ll) showNameChip(title || '', ll);
  const routeIdx = (sourceLayer && sourceLayer._routeIdx);
- // Pins have no _routeIdx — a view-mode pin click copies the name AND opens the
- // pin's Google Maps place link in a new tab (if the pin resolved to one),
- // so you can jump straight into Maps for directions / reviews / photos.
+ // Pins have no _routeIdx — a view-mode pin click copies the name to the
+ // clipboard and leaves the popup open. (It used to also open Google Maps and
+ // close the popup; that made every pin a jump off the site.)
  if(routeIdx == null && title){
    try{
      if(navigator.clipboard && navigator.clipboard.writeText){
@@ -1166,17 +1166,19 @@ map.on('popupopen', (e)=>{
        try{ document.execCommand('copy'); }catch(e){}
        document.body.removeChild(ta);
      }
-     // Open the Google place pin in a new tab
-     const pinData = sourceLayer && sourceLayer._pinData;
-     const placeUrl = pinData && pinData.place && pinData.place.url;
-     if(placeUrl){
-       window.open(placeUrl, '_blank', 'noopener,noreferrer');
-     }
+     // A pin click used to window.open(place.url) here and then close the popup
+     // below, so in View mode every pin jumped straight out to Google Maps and
+     // you never saw the popup. The popup is the point -- it carries the stage
+     // distance, the day notes and the scene text -- so View mode now leaves it
+     // open and the 📍 button inside it stays the way to Maps.
      // Tweak the chip text so you can see the copy happened
-     if(_nameChip){ _nameChip.textContent = '📋 ↗ ' + title; }
+     if(_nameChip){ _nameChip.textContent = '📋 ' + title; }
    }catch(e){}
  }
  setTimeout(()=>{
+   // Pins keep their popup open (see above); only routes get the chip-and-close
+   // treatment, which is what makes View mode a fast scan of the line itself.
+   if(routeIdx == null) return;
    try{ map.closePopup(popup); }catch(e){}
    // In View mode we still want the dir arrows + km labels on the
    // selected route — popupclose cleared them, so put them back.
@@ -3747,7 +3749,7 @@ function addPin(o){
  m.bindTooltip(esc(p.name),{sticky:true,direction:'top',offset:[0,-12],className:'rt-tip'});
  m.on('dragend',()=>{ const ll=m.getLatLng(); p.coords=[ll.lat,ll.lng]; savePins(); });
  m.on('click',()=>setSelectedPin(p));
- m._pinData = p;   // back-reference so the view-mode popup handler can read the Google place URL
+ m._pinData = p;   // back-reference from the Leaflet layer to the pin record
  m.addTo(pinLayer); p.marker=m; PINS.push(p);
  return p;
 }
