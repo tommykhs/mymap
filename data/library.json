@@ -759,10 +759,10 @@
     ]
   },
   {
-    "id": "taiwan-cycling",
-    "title": "Taiwan 環島 Cycling",
-    "desc": "環島1號線／大環島／小環島 三條主路線＋5 條經典支線，含四極點燈塔、9 天分段住宿點與沿線景點（路線：OpenRouteService×OpenStreetMap）",
-    "file": "taiwan-cycling/routes.geojson",
+    "id": "taiwan",
+    "title": "台灣環島",
+    "desc": "環島1號線／大環島／小環島 三條主路線＋5 條經典支線",
+    "file": "taiwan/routes.geojson",
     "pins": 61,
     "routes": 8,
     "groups": 4,

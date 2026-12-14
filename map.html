@@ -1146,8 +1146,11 @@ map.on('popupopen', (e)=>{
  // not a dismissal. Reuse the same flag to also skip _clearDirChevrons so
  // we can keep direction arrows + km markers visible under View mode.
  window._suppressNextPopupDeselect = true;
- if(ll) showNameChip(title || '', ll);
  const routeIdx = (sourceLayer && sourceLayer._routeIdx);
+ // Chip for routes only. A route's popup is closed on the next tick, so the chip
+ // IS the readout. A pin now keeps its popup open, so a chip on top of it is two
+ // labels for one tap — on a phone they overlap and cover the pin itself.
+ if(ll && routeIdx != null) showNameChip(title || '', ll);
  // Pins have no _routeIdx — a view-mode pin click copies the name to the
  // clipboard and leaves the popup open. (It used to also open Google Maps and
  // close the popup; that made every pin a jump off the site.)
@@ -1171,8 +1174,6 @@ map.on('popupopen', (e)=>{
      // you never saw the popup. The popup is the point -- it carries the stage
      // distance, the day notes and the scene text -- so View mode now leaves it
      // open and the 📍 button inside it stays the way to Maps.
-     // Tweak the chip text so you can see the copy happened
-     if(_nameChip){ _nameChip.textContent = '📋 ' + title; }
    }catch(e){}
  }
  setTimeout(()=>{
